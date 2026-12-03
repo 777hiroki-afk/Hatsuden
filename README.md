@@ -85,3 +85,8 @@ powercfg /requests                # 抑止中は SYSTEM 欄に powershell.exe �
 ## セキュリティ
 
 認証情報（Gmail アプリパスワード、SwitchBot トークン等）は `secrets.py` に置き、コミットしない（`.gitignore` 済み）。
+
+## 風呂の湯はりを遠隔で（解析中）
+
+`scan_water_heater.py` で LAN 上の給湯器（ECHONET Lite）を探す。読み取りだけで、操作はしない。
+手順と結果の見方は [docs/BATH_REMOTE.md](docs/BATH_REMOTE.md) を参照。
